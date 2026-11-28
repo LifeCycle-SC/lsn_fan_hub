@@ -1,0 +1,20 @@
+# 构建产物
+/obj/
+*.o
+*.d
+*.elf
+*.hex
+*.map
+*.lst
+*.siz
+*.su
+*.a
+
+# MRS / IDE 本地
+.mrs/
+.metadata/
+*.launch.bak
+
+# Python
+__pycache__/
+*.py[cod]
